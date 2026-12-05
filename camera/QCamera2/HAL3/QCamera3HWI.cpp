@@ -6088,7 +6088,7 @@ void QCamera3HardwareInterface::dumpMetadataToFile(tuning_params_t &meta,
             strftime (timeBuf, sizeof(timeBuf),
                     QCAMERA_DUMP_FRM_LOCATION"%Y%m%d%H%M%S", timeinfo);
         }
-        String8 filePath(timeBuf);
+        std::string filePath(timeBuf);
         snprintf(buf,
                 sizeof(buf),
                 "%dm_%s_%d.bin",
