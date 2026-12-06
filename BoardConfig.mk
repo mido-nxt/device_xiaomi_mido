@@ -85,6 +85,7 @@ TARGET_SUPPORT_HAL1 := false
 TARGET_SCREEN_DENSITY := 420
 TARGET_USES_ION := true
 TARGET_USES_LEGACY_FBDEV := true
+$(call soong_config_set,qtidisplay,legacy_fbdev,$(TARGET_USES_LEGACY_FBDEV))
 
 # Filesystem
 TARGET_USERIMAGES_USE_F2FS := true
