@@ -46,8 +46,8 @@ TARGET_VENDOR_PROP := $(DEVICE_PATH)/vendor.prop
 
 # Kernel
 TARGET_KERNEL_CONFIG := \
-        vendor/msm8953-perf_defconfig \
-        vendor/mi8953.config
+        vendor/msm8953_defconfig \
+        vendor/mido.config
 BOARD_KERNEL_BASE := 0x80000000
 BOARD_KERNEL_CMDLINE := androidboot.hardware=qcom msm_rtb.filter=0x237 ehci-hcd.park=3 lpm_levels.sleep_disabled=1 androidboot.bootdevice=7824900.sdhci earlycon=msm_hsl_uart,0x78af000 loop.max_part=7 androidboot.usbconfigfs=true
 BOARD_KERNEL_CMDLINE += androidboot.android_dt_dir=/non-existent androidboot.boot_devices=soc/7824900.sdhci
@@ -55,7 +55,7 @@ BOARD_KERNEL_IMAGE_NAME := Image.gz-dtb
 BOARD_KERNEL_PAGESIZE :=  2048
 BOARD_MKBOOTIMG_ARGS := --ramdisk_offset 0x01000000 --tags_offset 0x00000100
 TARGET_KERNEL_SOURCE := kernel/xiaomi/mido
-TARGET_KERNEL_VERSION := 4.19
+TARGET_KERNEL_VERSION := 5.4
 
 # ART
 ART_BUILD_TARGET_NDEBUG := true
