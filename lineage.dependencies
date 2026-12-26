@@ -1,14 +1,18 @@
-[
-  {
-    "repository": "LineageOS/android_hardware_xiaomi",
-    "target_path": "hardware/xiaomi",
-    "remote": "github",
-    "revision": "lineage-22.1"
-  },
- {
-   "repository": "NRanjan-17/kernel_xiaomi_mido",
-   "target_path": "kernel/xiaomi/mido",
-   "remote": "github",
-   "revision": "fifteen"
- }
-]
+   [
+     {
+       "remote": "github",
+       "repository": "LineageOS/android_hardware_xiaomi",
+       "target_path": "hardware/xiaomi",
+       "branch": "lineage-24.0"
+     },
+     {
+       "repository": "vendor_xiaomi_mido",
+       "target_path": "vendor/xiaomi/mido",
+       "branch": "lineage-24.0"
+     },
+     {
+       "repository": "kernel_xiaomi_mido",
+       "target_path": "kernel/xiaomi/mido",
+       "branch": "lineage-24.0"
+     }
+   ]

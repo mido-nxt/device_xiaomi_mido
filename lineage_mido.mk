@@ -29,13 +29,6 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 # Bootanimation Resolution
 TARGET_BOOT_ANIMATION_RES := 1080
 
-# Custom stuff
-EVO_BUILD_TYPE := Official
-TARGET_USES_LEGACY_BOOTANIMATION := true
-TARGET_FACE_UNLOCK_SUPPORTED := true
-TARGET_SUPPORTS_QUICK_TAP := false
-TARGET_USES_PICO_GAPPS := true
-
 # Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := mido
 PRODUCT_NAME := lineage_mido
