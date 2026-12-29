@@ -3,7 +3,7 @@
     "repository": "LineageOS/android_hardware_xiaomi",
     "target_path": "hardware/xiaomi",
     "remote": "github",
-    "revision": "lineage-22.1"
+    "revision": "lineage-24.0"
   },
   {
     "repository": "mido-nxt/kernel_xiaomi_mido-5.4",
@@ -15,6 +15,6 @@
     "repository": "mido-nxt/vendor_xiaomi_mido",
     "target_path": "vendor/xiaomi/mido",
     "remote": "github",
-    "revision": "mido/uclamp"
+    "revision": "mido/latest"
   }
 ]
