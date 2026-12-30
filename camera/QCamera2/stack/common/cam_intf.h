@@ -32,7 +32,7 @@
 
 // System dependencies
 #include <string.h>
-#include <media/msmb_isp-legacy-n.h>
+#include <media/msmb_isp.h>
 
 // Camera dependencies
 #include "cam_types.h"
